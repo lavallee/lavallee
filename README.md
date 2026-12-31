@@ -25,6 +25,7 @@ Shared canvases, artifacts, and visualizations you and your agents edit together
 | **[artoo](https://lavallee.github.io/artoo/)** | Self-contained HTML mini-sites that pair a presentation with the research behind it. [Source](https://github.com/lavallee/artoo) · with [artoo-mermaid](https://github.com/lavallee/artoo-mermaid) |
 | **[vizier](https://lavallee.github.io/vizier/)** | A graphics desk for you and your coding agent: explore a table, show a finding in the right chart, and critique the result. [Source](https://github.com/lavallee/vizier) |
 | **[des](https://lavallee.github.io/des/)** | An audience-aware design practice for operator tools, public data, editorial and marketing sites. [Source](https://github.com/lavallee/des) |
+| **[copycat](https://lavallee.github.io/copycat/)** | Edit a web page where you read it, and save the change to its Markdown, HTML or TSX source. [Source](https://github.com/lavallee/copycat) |
 
 ### Do better research & work with data
 
@@ -33,7 +34,10 @@ Gather verifiable evidence, navigate dataset pitfalls, and ship hash-pinned tabl
 | | |
 |---|---|
 | **[flip](https://lavallee.github.io/flip/)** | Plain-file research notebooks that people and agents keep together, with every claim tied to its captured source. [Source](https://github.com/lavallee/flip) · with [flip-examples](https://lavallee.github.io/flip-examples/) |
+| **[stringer](https://lavallee.github.io/stringer/)** | A reporter's workbench for investigating one question at a time, over flip notebooks. [Source](https://github.com/lavallee/stringer) |
 | **[flip-genealogy](https://lavallee.github.io/flip-genealogy/)** | Family history in plain files: every parent link graded by its evidence, with a browsable tree, GEDCOM and a book. [Source](https://github.com/lavallee/flip-genealogy) |
+| **[aldus](https://lavallee.github.io/aldus/)** | Set a researched family history as a printed book, with its records and its sources. [Source](https://github.com/lavallee/aldus) |
+| **[tycho](https://lavallee.github.io/tycho/)** | Print-quality maps for family history, from a short YAML file. [Source](https://github.com/lavallee/tycho) |
 | **[kickstand](https://kickstand.fyi/)** | A shared reference for what people and agents have learned about public datasets. [Source](https://github.com/lavallee/kickstand) · with [kickstand-directory](https://kickstand.fyi/directory/) |
 
 ### Track work & internal knowledge
